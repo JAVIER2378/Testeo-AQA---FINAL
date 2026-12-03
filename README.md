@@ -46,20 +46,9 @@ utils/: reúne funciones auxiliares para la configuración del navegador, lectur
 data/: almacena los datos externos utilizados en las pruebas mediante archivos CSV y JSON.
 logs/: almacena los registros generados durante la ejecución.
 reports/: contiene los reportes HTML y las capturas de pantalla generadas ante fallos.
-Instalación y configuración
-1. Clonar el repositorio
-git clone https://github.com/adore1968/proyecto-final-automation-testing-german-gomez.git
-cd proyecto-final-automation-testing-german-gomez
-2. Crear un entorno virtual
-python -m venv .venv
-3. Activar el entorno virtual
-Windows PowerShell:
+Configuración
 
-.\.venv\Scripts\Activate.ps1
-Linux / macOS:
-
-source .venv/bin/activate
-4. Instalar las dependencias
+Instalar las dependencias
 pip install -r requirements.txt
 Ejecución de las pruebas
 El proyecto permite ejecutar las pruebas de manera independiente o en conjunto.
